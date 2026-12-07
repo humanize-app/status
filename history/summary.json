@@ -40,17 +40,17 @@
     "url": "https://docs.humanize.app",
     "icon": "https://icons.duckduckgo.com/ip3/docs.humanize.app.ico",
     "slug": "docs",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 630,
-    "timeDay": 799,
-    "timeWeek": 715,
-    "timeMonth": 815,
-    "timeYear": 630,
+    "time": 627,
+    "timeDay": 449,
+    "timeWeek": 638,
+    "timeMonth": 791,
+    "timeYear": 627,
     "dailyMinutesDown": {}
   }
 ]
